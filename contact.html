@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact TechUp — Get in touch for projects, collaborations, and opportunities." />
+  <title>Contact Us | TechUp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="contact-page">
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="navbar__brand">TechUp</a>
+
+      <button class="navbar__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html" class="navbar__link">Home</a></li>
+        <li><a href="team.html" class="navbar__link">Team</a></li>
+        <li class="navbar__dropdown">
+          <button class="navbar__link navbar__dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Work
+            <svg class="navbar__chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <ul class="navbar__dropdown-menu" role="menu">
+            <li role="none"><a href="index.html#projects" role="menuitem">Projects</a></li>
+            <li role="none"><a href="hackathons.html" role="menuitem">Hackathons</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#services" class="navbar__link">Services</a></li>
+        <li><a href="index.html#gallery" class="navbar__link">Gallery</a></li>
+        <li><a href="contact.html" class="navbar__link navbar__link--cta is-active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="page-hero page-hero--contact" id="contact-hero">
+      <div class="page-hero__bg" aria-hidden="true"></div>
+      <div class="page-hero__orb page-hero__orb--1" aria-hidden="true"></div>
+      <div class="page-hero__orb page-hero__orb--2" aria-hidden="true"></div>
+
+      <div class="container page-hero__inner">
+        <span class="page-hero__label reveal">We're Listening</span>
+        <h1 class="page-hero__title reveal">Get In Touch</h1>
+        <p class="page-hero__subtitle reveal">
+          Have a project or opportunity? Let's connect and build something impactful.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT MAIN ========== -->
+    <section class="section contact-page-main" id="contact-form-section">
+      <div class="container contact-page__layout">
+
+        <!-- Form card -->
+        <div class="contact-page__form-wrap reveal">
+          <form
+            class="contact-form contact-form--page"
+            id="contact-page-form"
+            data-contact-form
+            action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST"
+            aria-describedby="contact-page-feedback"
+          >
+            <h2 class="contact-form__heading">Send us a message</h2>
+            <p class="contact-form__subtext">We typically respond within 24 hours.</p>
+
+            <input type="hidden" name="_subject" value="New inquiry — TechUp Portfolio" />
+
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your name" required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@company.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="6" placeholder="Tell us about your project or opportunity…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+
+            <p class="form-feedback" id="contact-page-feedback" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-page__backup reveal">
+            <p class="contact-page__backup-text">Prefer email?</p>
+            <a
+              href="mailto:sahayaditiad@gmail.com,mathurumang845@gmail.com,priyankapramanik.2004@gmail.com?subject=TechUp%20Portfolio%20Inquiry"
+              class="btn btn--outline btn--full contact-page__backup-btn"
+            >
+              Email Team Directly
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact info -->
+        <aside class="contact-page__info reveal" aria-label="Contact information">
+          <div class="contact-info-card">
+            <h2 class="contact-info-card__title">Reach the team</h2>
+            <p class="contact-info-card__desc">
+              Messages submitted here are delivered to our primary inbox and shared with the team.
+            </p>
+
+            <ul class="contact-info-list">
+              <li>
+                <span class="contact-info-list__label">Aditi</span>
+                <a href="mailto:sahayaditiad@gmail.com">sahayaditiad@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-info-list__label">Umang</span>
+                <a href="mailto:mathurumang845@gmail.com">mathurumang845@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-info-list__label">Priyanka</span>
+                <a href="mailto:priyankapramanik.2004@gmail.com">priyankapramanik.2004@gmail.com</a>
+              </li>
+            </ul>
+
+            <div class="contact-info-card__location">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <span>India</span>
+            </div>
+          </div>
+
+          <div class="contact-info-note">
+            <p>
+              <strong>How it works:</strong> Form submissions go to
+              <a href="mailto:mathurumang845@gmail.com">mathurumang845@gmail.com</a>
+              via Formspree. Gmail forwarding delivers copies to the rest of the team.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">TechUp</a>
+        <p class="footer__tagline">Engineering clarity. Delivering impact.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer quick links">
+        <h4 class="footer__heading">Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="hackathons.html">Hackathons</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav" aria-label="Footer services">
+        <h4 class="footer__heading">Services</h4>
+        <ul>
+          <li><a href="index.html#services">Website Development</a></li>
+          <li><a href="index.html#services">LinkedIn Optimization</a></li>
+          <li><a href="index.html#services">Digital Marketing</a></li>
+          <li><a href="index.html#services">DevOps Solutions</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social">
+        <h4 class="footer__heading">Connect</h4>
+        <ul class="footer__social-links">
+          <li><a href="mailto:mathurumang845@gmail.com">Email Team</a></li>
+          <li><a href="team.html">Meet the Team</a></li>
+        </ul>
+        <a href="mailto:mathurumang845@gmail.com" class="footer__email">mathurumang845@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom container">
+      <p>&copy; <span id="year"></span> TechUp. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="formspree-config.js"></script>
+  <script src="contact-handler.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

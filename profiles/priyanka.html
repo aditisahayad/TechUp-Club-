@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Priyanka Pramanik — DevOps Engineer. Docker, Kubernetes, CI/CD, and cloud-native deployments at TechUp." />
+  <title>Priyanka Pramanik | TechUp Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="profile-page profile-page--priyanka">
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="../index.html" class="navbar__brand">TechUp</a>
+
+      <button class="navbar__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="../index.html" class="navbar__link">Home</a></li>
+        <li><a href="../team.html" class="navbar__link is-active" aria-current="page">Team</a></li>
+        <li class="navbar__dropdown">
+          <button class="navbar__link navbar__dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Work
+            <svg class="navbar__chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <ul class="navbar__dropdown-menu" role="menu">
+            <li role="none"><a href="../index.html#projects" role="menuitem">Projects</a></li>
+            <li role="none"><a href="../hackathons.html" role="menuitem">Hackathons</a></li>
+          </ul>
+        </li>
+        <li><a href="../index.html#services" class="navbar__link">Services</a></li>
+        <li><a href="../index.html#gallery" class="navbar__link">Gallery</a></li>
+        <li><a href="../contact.html" class="navbar__link navbar__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="profile-hero" id="profile-hero">
+      <div class="profile-hero__bg" aria-hidden="true"></div>
+      <div class="container profile-hero__inner">
+        <div class="profile-hero__visual reveal">
+          <div class="profile-hero__photo-wrap">
+            <img src="../assets/images/Priyanka Pic.jpeg" alt="Priyanka Pramanik" class="profile-hero__photo" width="320" height="400" />
+          </div>
+          <a href="../team.html" class="profile-hero__back">← Back to Team</a>
+        </div>
+
+        <div class="profile-hero__content reveal">
+          <span class="profile-hero__label">TechUp · DevOps</span>
+          <h1 class="profile-hero__name">Priyanka Pramanik</h1>
+          <p class="profile-hero__role">DevOps Engineer</p>
+          <p class="profile-hero__intro">
+            MCA student passionate about cloud-native systems — shipping reliable pipelines,
+            containerized apps, and clean deployments from code to production.
+          </p>
+
+          <ul class="profile-hero__meta">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+              India
+            </li>
+            <li>
+              <a href="mailto:priyankapramanik.2004@gmail.com">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5"/></svg>
+                priyankapramanik.2004@gmail.com
+              </a>
+            </li>
+          </ul>
+
+          <div class="profile-hero__actions">
+            <a href="../assets/resume/Priyanka_Resume.pdf" class="btn btn--primary" download="Priyanka_Resume.pdf" target="_blank" rel="noopener noreferrer">Download Resume</a>
+            <a href="https://www.linkedin.com/in/priyanka-pramanik-435391376" class="btn btn--outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+          <div class="profile-hero__actions profile-hero__actions--social">
+            <a href="https://github.com/pinki1099" class="btn btn--outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section profile-section" id="about">
+      <div class="container">
+        <header class="profile-section__header reveal">
+          <span class="section__label">About</span>
+          <h2 class="section__title">Summary</h2>
+        </header>
+        <blockquote class="profile-about reveal">
+          <p>
+            Motivated MCA student with strong interest in Software Development, DevOps, and Cloud Technologies.
+            Experienced in building applications and working with modern deployment tools.
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section profile-section profile-section--alt" id="skills">
+      <div class="container">
+        <header class="profile-section__header reveal">
+          <span class="section__label">Expertise</span>
+          <h2 class="section__title">Technical Skills</h2>
+        </header>
+
+        <div class="profile-skills">
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Languages</h3>
+            <ul class="skill-group__tags">
+              <li>Java</li>
+              <li>Python</li>
+              <li>C++</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Web</h3>
+            <ul class="skill-group__tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">DevOps</h3>
+            <ul class="skill-group__tags">
+              <li>Docker</li>
+              <li>Jenkins</li>
+              <li>Kubernetes</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Tools</h3>
+            <ul class="skill-group__tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Linux</li>
+              <li>MS Office</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section profile-section" id="experience">
+      <div class="container">
+        <header class="profile-section__header reveal">
+          <span class="section__label">Career</span>
+          <h2 class="section__title">Experience</h2>
+        </header>
+
+        <ol class="profile-timeline">
+          <li class="profile-timeline__item reveal">
+            <div class="profile-timeline__marker" aria-hidden="true"></div>
+            <article class="profile-timeline__card">
+              <header class="profile-timeline__head">
+                <h3 class="profile-timeline__role">DevOps Intern</h3>
+                <span class="profile-timeline__org">Venturing Digitally Private Limited</span>
+              </header>
+              <ul class="profile-timeline__list">
+                <li>Worked with Linux systems in real deployment environments</li>
+                <li>Learned CI/CD concepts and pipeline fundamentals</li>
+                <li>Gained hands-on experience in deployment workflows</li>
+                <li>Understood cloud and DevOps best practices</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section profile-section profile-section--alt" id="projects">
+      <div class="container">
+        <header class="profile-section__header reveal">
+          <span class="section__label">Portfolio</span>
+          <h2 class="section__title">Projects</h2>
+        </header>
+
+        <div class="profile-projects profile-projects--two">
+          <article class="profile-project profile-project--featured reveal">
+            <span class="profile-project__tag">MERN · Cloud</span>
+            <h3 class="profile-project__title">Wanderlust Web Application</h3>
+            <ul class="profile-project__list">
+              <li>MERN stack application with full-stack architecture</li>
+              <li>Cloud-native deployment using Docker, Jenkins, and Kubernetes</li>
+              <li>Automated deployment pipeline for reliable releases</li>
+              <li>Responsive UI across devices</li>
+            </ul>
+          </article>
+
+          <article class="profile-project reveal">
+            <span class="profile-project__tag">Frontend</span>
+            <h3 class="profile-project__title">Number Guessing Game</h3>
+            <ul class="profile-project__list">
+              <li>Built using HTML, CSS, and JavaScript</li>
+              <li>Interactive gameplay with intuitive UX</li>
+              <li>Score tracking system</li>
+              <li>Clean, minimal UI design</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section profile-section" id="education">
+      <div class="container">
+        <header class="profile-section__header reveal">
+          <span class="section__label">Academics</span>
+          <h2 class="section__title">Education</h2>
+        </header>
+
+        <div class="profile-edu profile-edu--stacked">
+          <article class="profile-edu__card reveal">
+            <h3 class="profile-edu__degree">MCA</h3>
+            <p class="profile-edu__school">Sarala Birla University</p>
+            <span class="profile-edu__period">2025 – 2027</span>
+          </article>
+          <article class="profile-edu__card reveal">
+            <h3 class="profile-edu__degree">BCA</h3>
+            <p class="profile-edu__school">Jamshedpur Women's University</p>
+            <span class="profile-edu__grade">81%</span>
+            <span class="profile-edu__period">2022 – 2025</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section class="section profile-section profile-section--alt" id="certifications">
+      <div class="container">
+        <header class="profile-section__header reveal">
+          <span class="section__label">Credentials</span>
+          <h2 class="section__title">Certifications</h2>
+        </header>
+
+        <div class="profile-certs profile-certs--duo">
+          <article class="profile-cert reveal">
+            <h3 class="profile-cert__title">Programming in Java</h3>
+            <p class="profile-cert__org">NPTEL — Elite + Silver</p>
+            <a href="https://drive.google.com/file/d/1SNR7vWDpQ-GQmZUIrQxKtIReyRMWdkIf/view?usp=sharing" class="btn btn--sm btn--outline profile-cert__btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+          </article>
+
+          <article class="profile-cert reveal">
+            <h3 class="profile-cert__title">DevOps Internship</h3>
+            <p class="profile-cert__org">Venturing Digitally Private Limited</p>
+            <a href="https://drive.google.com/file/d/193BAISRiBw8BAqK0qOKNdyWnaRhc25Q6/view?usp=sharing" class="btn btn--sm btn--outline profile-cert__btn" target="_blank" rel="noopener noreferrer">View Certificate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOFT SKILLS ========== -->
+    <section class="section profile-section" id="soft-skills">
+      <div class="container">
+        <header class="profile-section__header reveal">
+          <span class="section__label">Strengths</span>
+          <h2 class="section__title">Soft Skills</h2>
+        </header>
+
+        <ul class="profile-soft-skills reveal">
+          <li class="profile-soft-skills__item">
+            <span class="profile-soft-skills__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 10a4 4 0 108 0M4 20v-1a4 4 0 014-4h8a4 4 0 014 4v1" stroke="currentColor" stroke-width="1.5"/><path d="M16 7a3 3 0 10-6 0" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <span class="profile-soft-skills__label">Communication</span>
+          </li>
+          <li class="profile-soft-skills__item">
+            <span class="profile-soft-skills__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 11a4 4 0 108 0M4 20v-1a4 4 0 014-4h8a4 4 0 014 4v1" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <span class="profile-soft-skills__label">Teamwork</span>
+          </li>
+          <li class="profile-soft-skills__item">
+            <span class="profile-soft-skills__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4l2-4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="profile-soft-skills__label">Leadership</span>
+          </li>
+          <li class="profile-soft-skills__item">
+            <span class="profile-soft-skills__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 18h16M7 14l3-4 3 3 4-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="profile-soft-skills__label">Problem Solving</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT CTA ========== -->
+    <section class="cta-banner profile-cta" aria-labelledby="profile-cta-heading">
+      <div class="container cta-banner__inner reveal">
+        <h2 class="cta-banner__title" id="profile-cta-heading">Let's connect and build something impactful</h2>
+        <p class="cta-banner__text">
+          Open to DevOps, cloud, and software development roles. Reach out via email or LinkedIn.
+        </p>
+        <div class="profile-cta__actions">
+          <a href="mailto:priyankapramanik.2004@gmail.com?subject=Hello%20Priyanka%20%E2%80%94%20TechUp%20Portfolio" class="btn btn--primary btn--lg">Email Priyanka</a>
+          <a href="https://www.linkedin.com/in/priyanka-pramanik-435391376" class="btn btn--ghost btn--lg" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/pinki1099" class="btn btn--ghost btn--lg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="../index.html" class="footer__logo">TechUp</a>
+        <p class="footer__tagline">Engineering clarity. Delivering impact.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer quick links">
+        <h4 class="footer__heading">Quick Links</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../team.html">Team</a></li>
+          <li><a href="../hackathons.html">Hackathons</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav" aria-label="Footer services">
+        <h4 class="footer__heading">Services</h4>
+        <ul>
+          <li><a href="../index.html#services">Website Development</a></li>
+          <li><a href="../index.html#services">LinkedIn Optimization</a></li>
+          <li><a href="../index.html#services">Digital Marketing</a></li>
+          <li><a href="../index.html#services">DevOps Solutions</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social">
+        <h4 class="footer__heading">Connect</h4>
+        <ul class="footer__social-links">
+          <li><a href="https://www.linkedin.com/in/priyanka-pramanik-435391376" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/pinki1099" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="mailto:priyankapramanik.2004@gmail.com">Email</a></li>
+        </ul>
+        <a href="mailto:priyankapramanik.2004@gmail.com" class="footer__email">priyankapramanik.2004@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom container">
+      <p>&copy; <span id="year"></span> TechUp. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>

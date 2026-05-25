@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet the TechUp team — AI, full-stack, data, and DevOps specialists building impactful digital solutions." />
+  <title>Our Team | TechUp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="team-page">
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="navbar__brand">TechUp</a>
+
+      <button class="navbar__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html" class="navbar__link">Home</a></li>
+        <li><a href="team.html" class="navbar__link is-active" aria-current="page">Team</a></li>
+        <li class="navbar__dropdown">
+          <button class="navbar__link navbar__dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+            Work
+            <svg class="navbar__chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <ul class="navbar__dropdown-menu" role="menu">
+            <li role="none"><a href="index.html#projects" role="menuitem">Projects</a></li>
+            <li role="none"><a href="hackathons.html" role="menuitem">Hackathons</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#services" class="navbar__link">Services</a></li>
+        <li><a href="index.html#gallery" class="navbar__link">Gallery</a></li>
+        <li><a href="contact.html" class="navbar__link navbar__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="page-hero" id="team-header">
+      <div class="page-hero__bg" aria-hidden="true"></div>
+      <div class="page-hero__orb page-hero__orb--1" aria-hidden="true"></div>
+      <div class="page-hero__orb page-hero__orb--2" aria-hidden="true"></div>
+
+      <div class="container page-hero__inner">
+        <span class="page-hero__label reveal">TechUp Collective</span>
+        <h1 class="page-hero__title reveal">Meet Our Team</h1>
+        <p class="page-hero__subtitle reveal">
+          A passionate group of developers building impactful digital solutions.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== TEAM GRID ========== -->
+    <section class="section team-showcase" id="team-grid" aria-labelledby="team-grid-heading">
+      <div class="container">
+        <h2 id="team-grid-heading" class="visually-hidden">Team members</h2>
+
+        <div class="team-page__grid">
+
+          <!-- Aditi -->
+          <article class="team-card team-card--page reveal">
+            <div class="team-card__image-wrap">
+              <img src="assets/images/Aditi Pic.jpeg" alt="Aditi — AI/ML Engineer" class="team-card__image" loading="lazy" />
+            </div>
+            <div class="team-card__body">
+              <h3 class="team-card__name">Aditi</h3>
+              <p class="team-card__role">AI/ML Engineer &amp; Social Media Manager</p>
+              <p class="team-card__bio">
+                Bridges intelligent models with brand presence — turning data into decisions and audiences into communities.
+              </p>
+              <div class="team-card__actions">
+                <a href="profiles/aditi.html" class="btn btn--sm btn--primary">View Profile</a>
+                <a href="https://www.linkedin.com/in/aditisahay24/" class="btn btn--sm btn--outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Umang -->
+          <article class="team-card team-card--page reveal">
+            <div class="team-card__image-wrap">
+              <img src="assets/images/Umang Pic.jpeg" alt="Umang — Data Analyst & Full Stack Developer" class="team-card__image" loading="lazy" />
+            </div>
+            <div class="team-card__body">
+              <h3 class="team-card__name">Umang</h3>
+              <p class="team-card__role">Data Analyst &amp; Full Stack Developer</p>
+              <p class="team-card__bio">
+                From dashboards to deployable apps — crafts end-to-end experiences grounded in clean data and solid engineering.
+              </p>
+              <div class="team-card__actions">
+                <a href="profiles/umang.html" class="btn btn--sm btn--primary">View Profile</a>
+                <a href="https://www.linkedin.com/in/umang-mathur-um/" class="btn btn--sm btn--outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Priyanka -->
+          <article class="team-card team-card--page reveal">
+            <div class="team-card__image-wrap">
+              <img src="assets/images/Priyanka Pic.jpeg" alt="Priyanka — DevOps Engineer" class="team-card__image" loading="lazy" />
+            </div>
+            <div class="team-card__body">
+              <h3 class="team-card__name">Priyanka</h3>
+              <p class="team-card__role">DevOps Engineer</p>
+              <p class="team-card__bio">
+                Keeps releases fast and infrastructure resilient — pipelines, cloud, and monitoring that teams can trust at scale.
+              </p>
+              <div class="team-card__actions">
+                <a href="profiles/priyanka.html" class="btn btn--sm btn--primary">View Profile</a>
+                <a href="https://www.linkedin.com/in/priyanka-pramanik-435391376/" class="btn btn--sm btn--outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT TEAM ========== -->
+    <section class="section about-team" id="about-team">
+      <div class="container about-team__inner reveal">
+        <div class="about-team__content">
+          <span class="section__label">Who We Are</span>
+          <h2 class="section__title">Built on collaboration</h2>
+          <p class="about-team__text">
+            TechUp is a tight-knit team where AI meets full-stack craft and DevOps discipline.
+            We believe the best products emerge when diverse skills align around a shared goal —
+            shipping work that is thoughtful, reliable, and ready for the real world.
+          </p>
+        </div>
+
+        <ul class="about-team__pillars">
+          <li class="about-pillar reveal">
+            <span class="about-pillar__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 12l3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <h3 class="about-pillar__title">Collaboration</h3>
+            <p class="about-pillar__desc">We pair strengths across ML, data, and infrastructure so every project benefits from the full stack of our expertise.</p>
+          </li>
+          <li class="about-pillar reveal">
+            <span class="about-pillar__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3v4M12 17v4M3 12h4M17 12h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <h3 class="about-pillar__title">Innovation</h3>
+            <p class="about-pillar__desc">From hackathon prototypes to production systems, we explore new tools and approaches without losing sight of what users need.</p>
+          </li>
+          <li class="about-pillar reveal">
+            <span class="about-pillar__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 18h16M6 14l3-4 3 3 5-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="about-pillar__title">Problem-solving</h3>
+            <p class="about-pillar__desc">Complex challenges get broken into clear steps — we diagnose root causes, iterate fast, and deliver solutions that last.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-banner cta-banner--team" aria-labelledby="team-cta-heading">
+      <div class="container cta-banner__inner reveal">
+        <h2 class="cta-banner__title" id="team-cta-heading">Want to work with us?</h2>
+        <p class="cta-banner__text">
+          Whether you're hiring, partnering, or launching something new — we'd love to hear from you.
+        </p>
+        <a href="contact.html" class="btn btn--primary btn--lg">Contact Us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo">TechUp</a>
+        <p class="footer__tagline">Engineering clarity. Delivering impact.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer quick links">
+        <h4 class="footer__heading">Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="index.html#projects">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav" aria-label="Footer services">
+        <h4 class="footer__heading">Services</h4>
+        <ul>
+          <li><a href="index.html#services">Website Development</a></li>
+          <li><a href="index.html#services">LinkedIn Optimization</a></li>
+          <li><a href="index.html#services">Digital Marketing</a></li>
+          <li><a href="index.html#services">DevOps Solutions</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social">
+        <h4 class="footer__heading">Connect</h4>
+        <ul class="footer__social-links">
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a></li>
+        </ul>
+        <a href="mailto:hello@techup.team" class="footer__email">hello@techup.team</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom container">
+      <p>&copy; <span id="year"></span> TechUp. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
